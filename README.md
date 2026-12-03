@@ -1,3 +1,6 @@
+bottom):
+
+```markdown
 # 📡 Mini-Fing: Ultimate Network Toolkit
 
 **A custom-built, 29-tool network scanning and cybersecurity suite built entirely from scratch on an Android phone using Termux and Python.**
@@ -59,9 +62,39 @@ If you want to run this on your own Android phone, follow these steps:
 pkg update && pkg upgrade -y
 pkg install python git nano nmap whois termux-api clang inetutils qrencode -y
 python -m pip install zeroconf flask
+```
 
+4. Clone the MAC address bypass tool (required for Android 10+):
 
+```bash
+git clone https://github.com/thangnhox/ip4termux.git
+cd ip4termux
+clang -O2 -Wall ip.c -o mini_ip
+cd ~
+```
+
+5. Clone this repository and run the toolkit:
+
+```bash
+git clone https://github.com/livysurf/mini-fing.git
+cd mini-fing
+python ultimate.py
+```
+
+---
 
 ⚠️ Disclaimer
 
 This tool is built for educational purposes and White Hat hacking only. Do not use this against networks or websites you do not own or have explicit permission to test. The developer assumes no liability for misuse.
+
+```
+
+### Step 3: Save and Push
+1. Save (`CTRL + O`, `Enter`).
+2. Exit (`CTRL + X`).
+3. Push it:
+```bash
+cd ~/mini-fing
+git add README.md
+git commit -m "Finalized README with disclaimer"
+git push
