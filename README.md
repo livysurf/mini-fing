@@ -7,8 +7,7 @@
 
 You can download the main script directly to your phone or PC:
 
-[⬇️ Download `ultimate.py`](https://raw.githubusercontent.com/livysurf/mini-fing/master/ultimate.py)
-
+<a href="https://raw.githubusercontent.com/livysurf/mini-fing/master/ultimate.py" download>⬇️ Click here to download ultimate.py</a>
 ---
 
 ## 🚀 Features (29 Tools)
