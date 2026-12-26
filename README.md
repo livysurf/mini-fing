@@ -93,3 +93,16 @@ cd ~/mini-fing
 git add README.md
 git commit -m "Finalized README with disclaimer"
 git push
+
+---
+
+## 📡 Nearby Radar (`nearby.py`)
+
+- Shows how many Wi-Fi networks/routers are around you (RSSI + quality)
+- Detects crowded channels (when Android exposes channel data)
+- Maps LAN device proximity via ping latency
+
+Run:
+```bash
+python ~/mini-fing/nearby.py
+```
