@@ -1116,7 +1116,7 @@ def run_activity_profiler():
 def main():
     while True:
         print("\n" + "="*35 + "\n🔥 MINI-FING: ULTIMATE v2 🔥\n" + "="*35)
-        print("1.  Network Scanner\n2.  Wi-Fi Analyzer\n3.  Speed Test\n4.  Traceroute\n5.  Header Grab + Audit\n6.  Banner Grabber\n7.  Wake-on-LAN\n8.  DNS Lookup\n9.  WHOIS\n10. Multi-Hash Gen\n11. IP Geolocation\n12. Subdomain Finder\n13. Password Gen\n14. Enhanced Port Scan\n15. MAC Lookup\n16. URL Expander\n17. Base64 Tool\n18. SSL Checker\n19. Web Tech Detect\n20. Multi-Hash Cracker\n21. Enhanced Dir Buster\n22. ARP Spoof Detector\n23. Port Ping\n24. Advanced DNS\n25. Web Status\n26. File Hasher\n27. UUID Gen\n28. QR Code\n29. Live Radar\n30. Activity Profiler\n31. Nearby Radar\n32. Exit")
+        print("1.  Network Scanner\n2.  Wi-Fi Analyzer\n3.  Speed Test\n4.  Traceroute\n5.  Header Grab + Audit\n6.  Banner Grabber\n7.  Wake-on-LAN\n8.  DNS Lookup\n9.  WHOIS\n10. Multi-Hash Gen\n11. IP Geolocation\n12. Subdomain Finder\n13. Password Gen\n14. Enhanced Port Scan\n15. MAC Lookup\n16. URL Expander\n17. Base64 Tool\n18. SSL Checker\n19. Web Tech Detect\n20. Multi-Hash Cracker\n21. Enhanced Dir Buster\n22. ARP Spoof Detector\n23. Port Ping\n24. Advanced DNS\n25. Web Status\n26. File Hasher\n27. UUID Gen\n28. QR Code\n29. Live Radar\n30. Activity Profiler\n31. Nearby Radar\n32. EXIF Photo Spy\n33. Exit")
         print("="*35)
         try: choice = input("Choose (1-33): ").strip()
         except (KeyboardInterrupt, EOFError): print("\nExiting. Stay stealthy! 🕵️‍♂️"); break
