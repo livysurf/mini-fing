@@ -1,108 +1,95 @@
-
 # 📡 Mini-Fing: Ultimate Network Toolkit
 
-**A custom-built, 29-tool network scanning and cybersecurity suite built entirely from scratch on an Android phone using Termux and Python.**
+[![Python](https://img.shields.io/badge/Python-3.14-555?style=for-the-badge&labelColor=3670A0&logo=python&logoColor=ffdd54)](https://python.org)
+[![Termux](https://img.shields.io/badge/Termux-Android-000000?style=for-the-badge&logo=termux&logoColor=white)](https://termux.dev)
+[![Stars](https://img.shields.io/github/stars/livysurf/mini-fing?style=for-the-badge&logo=github&color=121011)](https://github.com/livysurf/mini-fing/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/livysurf/mini-fing?style=for-the-badge&logo=git&logoColor=white)](https://github.com/livysurf/mini-fing/commits)
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Toolkit-00e5ff?style=for-the-badge&logo=kalilinux&logoColor=white)](https://github.com/livysurf/mini-fing)
+
+**A custom-built, 32-tool network scanning, OSINT, and cybersecurity suite built entirely from scratch on an Android phone using Termux and Python.**
+
+---
 
 ## 📥 Download
 
-[⬇️ **Click here to view the code**](https://raw.githubusercontent.com/livysurf/mini-fing/master/ultimate.py)
+[⬇️ **View / Download `ultimate.py`**](https://raw.githubusercontent.com/livysurf/mini-fing/master/ultimate.py)
 
-*Note: If the link opens as a text page, just tap the three dots in your browser and hit **"Download"** or **"Save Page"** to save it to your phone as `ultimate.py`.*
-## 🚀 Features (29 Tools)
+> *Note: If the link opens as a text page, tap the three dots in your browser and select **Download** or **Save Page** to save it as `ultimate.py`.*
 
-### 🕸️ Network Tools
-1. **Network Scanner:** Maps all devices on your Wi-Fi, detects vendors, and remembers device names.
-2. **Wi-Fi Info:** Analyzes signal strength (dBm), link speed, and frequency.
-3. **Speed Test:** Checks your internet download speed using Cloudflare.
-4. **Traceroute:** Maps the path your data takes across the internet.
-5. **Header Grabber:** Fetches HTTP headers to identify web servers and tech stacks.
-6. **Banner Grabber:** Connects to open ports to read the software banner (e.g., SSH, Telnet).
-7. **Wake-on-LAN:** Turn on smart TVs or PCs remotely using Magic Packets.
-8. **DNS Lookup:** Resolves domain names to IP addresses.
-9. **WHOIS:** Finds public registration details for a domain.
-10. **IP Geolocation:** Finds the city, country, and ISP of any IP address.
-11. **Subdomain Finder:** Uses OSINT (crt.sh) to find hidden subdomains.
-12. **Port Scan:** Scans common ports (21, 22, 80, 443, etc.) for open doors.
-13. **MAC Lookup:** Identifies the manufacturer of a MAC address.
-14. **URL Expander:** Unshortens bit.ly and other short links to reveal the real destination.
-15. **SSL Checker:** Verifies SSL certificates and expiration dates.
-16. **Tech Detector:** Guesses the framework a website uses (WordPress, React, Next.js).
-17. **Dir Buster:** Scans for hidden web directories (`/admin`, `/.env`, etc.).
-18. **ARP Spoof Detector:** Defends against MITM attacks by checking for duplicate MACs.
-19. **Port Ping:** Checks if a device is alive by pinging specific web ports.
-20. **Advanced DNS:** Pulls MX, TXT, NS, and A records.
-21. **Web Status:** Checks if a website is online (200 OK) or broken (404/500).
-22. **File Hasher:** Generates MD5 and SHA256 checksums for files.
-23. **UUID Gen:** Generates unique identifiers for development.
-24. **QR Code:** Generates scannable QR codes directly in the terminal.
+---
 
-### 🔐 Cryptography & Hacking
-25. **Hash Gen:** Converts text to MD5 or SHA256.
-26. **Hash Cracker:** Brute-forces MD5 hashes using a local dictionary.
-27. **Base64:** Encodes and decodes text.
-28. **Pass Gen:** Generates strong, random passwords.
-29. **Exit:** Closes the toolkit safely.
+## 🚀 Features (32 Tools)
+
+### 🕸️ Network & Recon
+1. **Network Scanner:** Maps all devices on your Wi-Fi, detects vendors, guesses device types, and remembers names.
+2. **Wi-Fi Analyzer:** Signal strength (dBm), link speed, frequency, and quality rating.
+3. **Speed Test:** Latency + Cloudflare 5 MB download speed test.
+4. **Traceroute:** Maps the network hops to a target.
+5. **Header Grab + Audit:** Fetches HTTP headers and checks 6 major security headers.
+6. **Banner Grabber:** Reads service banners on HTTP, HTTPS, SSH, FTP, SMTP, POP3, IMAP.
+7. **Wake-on-LAN:** Sends Magic Packets to wake TVs/PCs (global + local broadcast).
+8. **DNS Lookup:** Resolves A, AAAA, and aliases.
+9. **WHOIS:** Public domain registration & expiry info.
+10. **Multi-Hash Gen:** MD5, SHA1, SHA224, SHA256, SHA384, SHA512 (+ optional salt).
+11. **IP Geolocation:** City, ISP, coordinates, maps link, mobile/proxy/hosting flags.
+12. **Subdomain Finder:** OSINT via crt.sh certificate logs + save to file.
+13. **Password Gen:** Cryptographically strong passwords with entropy calculation.
+14. **Enhanced Port Scan:** Custom ports/ranges, threaded scan, service names & latency.
+15. **MAC Lookup:** Vendor lookup + randomized/local MAC detection.
+16. **URL Expander:** Follows redirect chain up to 10 hops.
+17. **Base64 Tool:** Encode / decode with auto padding fix.
+18. **SSL Checker:** Certificate issuer, validity, days left, TLS version, cipher, SANs.
+19. **Web Tech Detect:** Detects WordPress, React, Next.js, Cloudflare, AWS, Vercel, etc.
+20. **Multi-Hash Cracker:** MD5 / SHA1 / SHA256 dictionary crack + custom wordlist.
+21. **Enhanced Dir Buster:** 65+ hidden paths, threaded, color-coded, custom wordlist.
+22. **ARP Spoof Detector:** Detects duplicate IP↔MAC conflicts (ignores IPv6/multicast noise).
+23. **Port Ping:** Checks host liveness via common TCP ports.
+24. **Advanced DNS:** A, AAAA, MX, TXT, NS, CNAME, SOA.
+25. **Web Status:** Status code, final URL, response time, server, content type.
+26. **File Hasher:** MD5, SHA1, SHA256 for any local file.
+27. **UUID Gen:** Generate 1–100 UUID v4 values.
+28. **QR Code:** Terminal ANSI QR + saves `~/qr_code.png`.
+29. **Live Radar:** Real-time monitor for devices joining/leaving Wi-Fi.
+30. **Activity Profiler:** Ping jitter + game/streaming port guesses (Xbox, PSN, Steam, etc.).
+31. **Nearby Radar:** Scans surrounding Wi-Fi airwaves + LAN proximity (auto-skips on 5G/CGNAT).
+32. **EXIF Photo Spy:** Reads photo metadata (camera, date, GPS leak check) + strips metadata to save clean copy.
+33. **Exit:** Closes the toolkit safely.
 
 ---
 
 ## ⚙️ Installation (Termux)
 
-If you want to run this on your own Android phone, follow these steps:
-
-1. Install **Termux** (from F-Droid, not the Play Store).
-2. Install the **Termux:API** app (for Wi-Fi signal analysis).
-3. Open Termux and run these commands:
+1. Install **Termux** (F-Droid recommended) and **Termux:API** app.
+2. Open Termux and run:
 
 ```bash
 pkg update && pkg upgrade -y
-pkg install python git nano nmap whois termux-api clang inetutils qrencode -y
+pkg install python git nano nmap whois dnsutils traceroute termux-api clang inetutils qrencode libqrencode python-pillow -y
 python -m pip install zeroconf flask
 
+Compile the MAC address bypass C-tool (for Android 10+):
 
-4. Clone the MAC address bypass tool (required for Android 10+):
-
-bash
+cd ~
 git clone https://github.com/thangnhox/ip4termux.git
 cd ip4termux
 clang -O2 -Wall ip.c -o mini_ip
 cd ~
 
+Clone this repo and run:
 
-5. Clone this repository and run the toolkit:
-
-bash
 git clone https://github.com/livysurf/mini-fing.git
 cd mini-fing
 python ultimate.py
-```
 
----
+Give storage permission (for EXIF Photo Spy):
+
+termux-setup-storage
+
+📌 Notes
+
+· Some Android 13–15 devices hide Wi-Fi channel/frequency and /proc CPU stats due to OS privacy limits—tools handle this safely.
+· Always scan only networks, devices, and websites you own or have permission to test.
 
 ⚠️ Disclaimer
 
-This tool is built for educational purposes and White Hat hacking only. Do not use this against networks or websites you do not own or have explicit permission to test. The developer assumes no liability for misuse.
-
-
-
-### Step 3: Save and Push
-1. Save (`CTRL + O`, `Enter`).
-2. Exit (`CTRL + X`).
-3. Push it:
-```bash
-cd ~/mini-fing
-git add README.md
-git commit -m "Finalized README with disclaimer"
-git push
-
----
-
-## 📡 Nearby Radar (`nearby.py`)
-
-- Shows how many Wi-Fi networks/routers are around you (RSSI + quality)
-- Detects crowded channels (when Android exposes channel data)
-- Maps LAN device proximity via ping latency
-
-Run:
-```bash
-python ~/mini-fing/nearby.py
-```
+This tool is built for educational purposes and White Hat hacking only. Do not use this against networks, devices, or websites you do not own or have explicit permission to test. The developer assumes no liability for misuse.
